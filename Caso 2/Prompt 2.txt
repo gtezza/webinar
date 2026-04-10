@@ -1,0 +1,11 @@
+Prompt 2
+crear un dashboard basado en los datos de C:\Documentos\Charla Daniel\Charla 2 2026\Caso 2\online_shoppers_intention.csv
+##Habilidad de experto en Marketing con : Capacidad para calificar prospectos (Lead Scoring) en tiempo real basándose en la urgencia y el valor potencial e
+Identificación de clusters de comportamiento para personalizar la oferta.
+## especialista en datavisualization
+Crear una función que recorra el dataset de Python y genere una nueva columna Score_Intencion basada en las variables de comportamiento (tiempo en página, cantidad de búsquedas).
+Que Antigravity genere gráficos (usando Plotly o Matplotlib) y los guarde como imágenes o HTML que se muestran en el dashboard.
+Valor para el Dashboard: Permite mostrar el "Termómetro de Ventas" actualizado cada vez que el script corre.
+Una lista simple llamada "Top 10 Ventas Inminentes". Esto le ahorra horas al equipo comercial.
+
+-----------------------------------------------------

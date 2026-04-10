@@ -1,0 +1,22 @@
+# Master Prompt: Dashboard Ejecutivo de Inteligencia de Mercado (MBA)
+
+"Actúa como un experto en Data Storytelling y Analítica de Negocios. Crea un dashboard web premium, con estética Dark Mode (estilo GitHub/Vercel), diseñado específicamente para un Sales Manager que necesita identificar oportunidades de venta cruzada (Market Basket Analysis).
+fuente de datos Muestra - Supertienda.xls
+El dashboard debe tener las siguientes características críticas:
+
+1. Estructura Visual Premium:
+- Fondo oscuro profundo con contenedores tipo tarjeta (Glassmorphism sutil).
+- Colores acento: Verde neón para éxitos y Naranja/Rojo para alertas.
+- Tipografía moderna y limpia (ej. Inter o Roboto).
+
+2. Enfoque Híbrido de Análisis (El 'Cerebro' del Dashboard):
+- Visualización de Red Neuronal: Crea un gráfico de red dondel los nodos sean 'Subcategorías' de productos. Las líneas deben unir subcategorías que suelen comprarse juntas. El grosor de la línea debe indicar la fuerza del vínculo (Lift) y la transparencia la probabilidad (Confianza).
+- Detalles Operativos: Muestra una tabla detallada con las 200 mejores reglas de asociación, pero esta vez a nivel de 'Producto Individual' (no subcategoría).
+- Filtros Estratégicos: Permite filtrar por País, Segmento de Cliente (Consumidor vs Corporativo) y Periodo de Tiempo (Mes/Día).
+
+3. Componentes de Negocio:
+- KPIs Ejecutivos: Total de Pedidos, Ticket Promedio, Ganancia Actual e Impacto Proyectado por Venta Cruzada.
+- Tarjetas de Estrategia: Genera recomendaciones de 'Bundling' (paquetes) por producto, mostrando explícitamente los valores de Confianza (ej. 75%) y Lift (fuerza de relación).
+
+4. Tecnología Sugerida: 
+- HTML5 semántico, CSS3 moderno y JavaScript puro. Usa Plotly.js para el gráfico de red neuronal."
